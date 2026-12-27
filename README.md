@@ -1,16 +1,15 @@
-## Hi there 👋
+# >_ hello, i'm developer90210brr
 
-<!--
-**developer90210brr/developer90210brr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*i like to tinker.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### on the workbench
+
+**[Horizon](https://github.com/horizon-rust/horizon)** — contributions to Minecraft 26.4 rewritten in Rust
+
+**[fcast-wrapper](https://github.com/developer90210brr/fcast-wrapper)** — a Python client wrapper for the FCast video streaming receiver
+
+---
+
+`Rust` · `Python` · `tinkering`
